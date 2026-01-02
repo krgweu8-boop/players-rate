@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rate players/Rate players.vcxproj" Id="475f380b-177b-48ba-b60f-feaf6570daf6" />
+</Solution>
